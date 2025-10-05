@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ToDoList}",
+            "name": "Debug ToDoList",
+            "program": "${workspaceFolder:ToDoList}/.build/debug/ToDoList",
+            "preLaunchTask": "swift: Build Debug ToDoList"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ToDoList}",
+            "name": "Release ToDoList",
+            "program": "${workspaceFolder:ToDoList}/.build/release/ToDoList",
+            "preLaunchTask": "swift: Build Release ToDoList"
+        }
+    ]
+}

@@ -18,6 +18,7 @@ struct ComposedView<I: View>: GenericView {
         view.setupEnvironmentProperties(node: node)
         node.view = self
         node.children[0].update(using: view.body.view)
+        view.setupDynamicProperty(node: node)
     }
 
     static var size: Int? {
